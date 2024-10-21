@@ -3,7 +3,7 @@
 * [Change Log](https://github.com/Vaei/PhysicsHitReact?tab=readme-ov-file#changelog)
 * [Example Projects](https://github.com/Vaei/PhysicsHitReact/wiki/Example-Projects)
 
-## Push Pawn
+## Physics Hit React
 * [Overview](https://github.com/Vaei/PhysicsHitReact/wiki/)
 * [Performance](https://github.com/Vaei/PhysicsHitReact/wiki/Performance)
 
