@@ -10,4 +10,4 @@
 ## Guides
 * [Add to Third Person Template](https://github.com/Vaei/PhysicsHitReact/wiki/Setup-New-Project)
 * [Extend Hit React Component](https://github.com/Vaei/PhysicsHitReact/wiki/Blueprint-Only-Project)
-* [C++ Usage](https://github.com/Vaei/PhysicsHitReact/wiki/CPP-Project)
+* [C++ Usage](https://github.com/Vaei/PhysicsHitReact/wiki/CPP-Usage)
