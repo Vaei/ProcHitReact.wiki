@@ -4,7 +4,7 @@ TODO
 
 # Classes
 
-## UHitReactComponent
+## HitReactComponent
 
 This component is added to an actor, and handles the overall processing of Hit Reacts. For most users, this is all you need to know about.
 
