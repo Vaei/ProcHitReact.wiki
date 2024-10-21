@@ -2,7 +2,7 @@
 
 ## Difficulty Level
 > [!TIP]
-> **Incredibly Easy** difficulty :relieved:
+> **Incredibly Easy** :relieved:
 > <br>If you can install a plugin, add a component to an actor, then call a function on it, you can use Physics Hit React!
 
 ## Minimum Engine Version
