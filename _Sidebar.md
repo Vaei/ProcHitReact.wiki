@@ -5,6 +5,7 @@
 
 ## Physics Hit React
 * [Overview](https://github.com/Vaei/PhysicsHitReact/wiki/)
+* [Settings](https://github.com/Vaei/PhysicsHitReact/wiki/Settings)
 * [Performance](https://github.com/Vaei/PhysicsHitReact/wiki/Performance)
 
 ## Guides
