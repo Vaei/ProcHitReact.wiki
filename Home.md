@@ -8,7 +8,12 @@ TODO
 
 This component is added to an actor, and handles the overall processing of Hit Reacts. For most users, this is all you need to know about.
 
+> [!IMPORTANT]
+> For most users, this is the only part of the system you need to be aware of
+
 > [!TIP]
 > You can subclass to implement further functionality or override existing functionality
 
 ## FHitReact
+
+The core logic processor of individual hit react applications.
