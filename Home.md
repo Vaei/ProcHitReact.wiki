@@ -12,7 +12,8 @@ This component is added to an actor, and handles the overall processing of Hit R
 > For most users, this is the only part of the system you need to be aware of
 
 > [!TIP]
-> You can subclass to implement further functionality or override existing functionality
+> This component's details panels has a lot of properties you can customize
+> <br>You can subclass to implement further functionality or override existing functionality
 
 ## FHitReact
 
