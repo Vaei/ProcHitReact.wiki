@@ -13,3 +13,5 @@
 * [Extend Hit React Component](https://github.com/Vaei/PhysicsHitReact/wiki/Blueprint-Only-Project)
 * [C++ Usage](https://github.com/Vaei/PhysicsHitReact/wiki/CPP-Usage)
 * [Ignore Child Bones When Simulating](https://github.com/Vaei/PhysicsHitReact/wiki/Ignore-Child-Bones)
+
+* [Gameplay Cue](https://github.com/Vaei/PhysicsHitReact/wiki/Gameplay-Cue)
