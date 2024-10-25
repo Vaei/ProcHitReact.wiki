@@ -1,5 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/PhysicsHitReact/blob/main/Resources/Icon128.png">
 
+TODO -- THIS IS NOT READY
+
 > [!IMPORTANT]
 > If a hit react is triggered as a result of a gameplay ability, we need this to play on simulated proxies, which means we generally must send via Gameplay Cue
 > <br>In the simplest terms, a Gameplay Cue is used to send visual instructions to everyone
