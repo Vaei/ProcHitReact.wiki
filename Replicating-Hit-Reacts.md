@@ -22,9 +22,9 @@ If we want to send all of the data required to call `UHitReactComponent::HitReac
 > <br>`FHitReactImpulseWorldParams` contains 3 vectors, one for each impulse type
 > <br>If you do not change the vectors that aren't relevant to the impulse type(s) being applied, it should not occur additional cost via replication
 
-For example, if we have a generic hit react that occurs when characters walk into each other, we would declare a `FHitReactApplyParams OnWalkIntoCharacterParams;`.
+For example, if we have a generic hit react that occurs when characters walk into each other, we would declare a `FHitReactApplyParams OnWalkIntoCharacterParams;` and a corresponding function or event that we can call.
 
-Then all we would send when walking into another character, is an event `OnWalkIntoCharacter` along with `FHitReactImpulseWorldParams` which would then call `HitReact(OnWalkIntoCharacterParams)` for us.
+![UnrealEditor-Win64-DebugGame_2024-10-26_20-14-31](https://github.com/user-attachments/assets/c57ac72b-0d37-442a-884a-e86135010aeb)
 
 > [!TIP]
 > You could also send additional data along with the event, such as a magnitude, for anything that isn't constant
