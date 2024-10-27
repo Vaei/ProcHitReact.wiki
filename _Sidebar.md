@@ -18,3 +18,4 @@
 * [Ignore Child Bones When Simulating](https://github.com/Vaei/PhysicsHitReact/wiki/Ignore-Child-Bones)
 * [Replicating Hit Reacts](https://github.com/Vaei/PhysicsHitReact/wiki/Replicating-Hit-Reacts)
 * [Specifying the Mesh Component](https://github.com/Vaei/PhysicsHitReact/wiki/Specifying-the-Mesh-Component)
+* [Remap & Blacklist Bones](https://github.com/Vaei/PhysicsHitReact/wiki/Remap-and-Blacklist-Bones)
