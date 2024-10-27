@@ -7,6 +7,7 @@
 * [Overview](https://github.com/Vaei/PhysicsHitReact/wiki/)
 * [Settings](https://github.com/Vaei/PhysicsHitReact/wiki/Settings)
 * [Performance](https://github.com/Vaei/PhysicsHitReact/wiki/Performance)
+* [Debugging](https://github.com/Vaei/PhysicsHitReact/wiki/Debugging)
 
 ## Setup Guides
 * [Add to Third Person Template](https://github.com/Vaei/PhysicsHitReact/wiki/Setup-New-Project)
