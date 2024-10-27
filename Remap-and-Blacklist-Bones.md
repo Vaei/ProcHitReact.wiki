@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > Sometimes we don't choose a bone specifically, and take it from a `FHitResult` instead
-> <br>This means any and all bones could potentially be simulated if they have a physics body in the physics asset
+> <br>This means all bones could potentially be simulated if they have a physics body in the physics asset
 
 > [!NOTE]
 > When we pass a bone name to `HitReact()` we're telling it to simulate the body attached to the bone, not the bone itself
