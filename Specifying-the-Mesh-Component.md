@@ -16,3 +16,6 @@ Cast to the owner that owns the mesh we want to use, and cache the owner.
 # Mesh Selection
 
 Override `GetMeshFromOwner`, check if our cached owner IsValid, then get and return the relevant mesh
+
+> [!WARNING]
+> Avoid casting in `GetMeshFromOwner()` because it is called on Tick
