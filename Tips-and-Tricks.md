@@ -4,6 +4,15 @@
 
 When using a linear impulse, if we get shot in the arm, generally the desired result would be to simulate the `upperarm_l` and apply the impulse to the `hand_l`.
 
-Simulated bones support remapping, so you can remap `hand_l` and `lowerarm_l` onto `upperarm_l`
+We can use bone remapping to achieve this.
 
-Impact bones support remapping also, so you can remap `upperarm_l` and `lowerarm_l` onto `hand_l`
+On the HitReact component, modify the profile you want to setup for this.
+
+For SimulatedBoneMapping, remap `hand_l` and `lowerarm_l` onto `upperarm_l`
+
+For ImpactBoneMapping, remap `upperarm_l` and `lowerarm_l` onto `hand_l`
+
+Now when getting shot in any of those 3 bones, they will apply the impulse to the `hand_l` and simulate from `upperarm_l`.
+
+> [!TIP]
+> There are plenty of potential variations to this, feel free to experiment!
