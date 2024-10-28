@@ -16,7 +16,7 @@
 * [C++ Usage](https://github.com/Vaei/PhysicsHitReact/wiki/CPP-Usage)
 
 ## General Guides
-* [Profile Parameters](https://github.com/Vaei/PhysicsHitReact/wiki/Profile-Parameters)
+* [Blend Parameters](https://github.com/Vaei/PhysicsHitReact/wiki/Blend-Parameters)
 * [Ignore Child Bones When Simulating](https://github.com/Vaei/PhysicsHitReact/wiki/Ignore-Child-Bones)
 * [Replicating Hit Reacts](https://github.com/Vaei/PhysicsHitReact/wiki/Replicating-Hit-Reacts)
 * [Specifying the Mesh Component](https://github.com/Vaei/PhysicsHitReact/wiki/Specifying-the-Mesh-Component)
