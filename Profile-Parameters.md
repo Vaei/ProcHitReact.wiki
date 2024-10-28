@@ -2,6 +2,4 @@
 
 TODO
 
-# Blend
-
 TODO When changing blend func [view visuals for curves](https://easings.net/#)
