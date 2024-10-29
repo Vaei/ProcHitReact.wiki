@@ -5,7 +5,7 @@
 
 ## Proc Hit React
 * [Overview](https://github.com/Vaei/ProcHitReact/wiki/)
-* [Settings](https://github.com/Vaei/ProcHitReact/wiki/Settings)
+* [Parameters](https://github.com/Vaei/ProcHitReact/wiki/Parameters)
 * [Performance](https://github.com/Vaei/ProcHitReact/wiki/Performance)
 * [Debugging](https://github.com/Vaei/ProcHitReact/wiki/Debugging)
 * [Tips & Tricks](https://github.com/Vaei/ProcHitReact/wiki/Tips-and-Tricks)
