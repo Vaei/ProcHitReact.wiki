@@ -3,7 +3,7 @@
 ## Difficulty Level
 > [!TIP]
 > **Incredibly Easy** :relieved:
-> <br>If you can install a plugin, add a component to an actor, then call a function on it, you can use ProcHitReact!
+> <br>Add a component, and call `HitReact` -- Easy!
 
 ## Minimum Engine Version
 
