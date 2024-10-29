@@ -1,23 +1,23 @@
 # Navigation
 
-* [Change Log](https://github.com/Vaei/PhysicsHitReact?tab=readme-ov-file#changelog)
-* [Example Projects](https://github.com/Vaei/PhysicsHitReact/wiki/Example-Projects)
+* [Change Log](https://github.com/Vaei/ProcHitReact?tab=readme-ov-file#changelog)
+* [Example Projects](https://github.com/Vaei/ProcHitReact/wiki/Example-Projects)
 
-## Physics Hit React
-* [Overview](https://github.com/Vaei/PhysicsHitReact/wiki/)
-* [Settings](https://github.com/Vaei/PhysicsHitReact/wiki/Settings)
-* [Performance](https://github.com/Vaei/PhysicsHitReact/wiki/Performance)
-* [Debugging](https://github.com/Vaei/PhysicsHitReact/wiki/Debugging)
-* [Tips & Tricks](https://github.com/Vaei/PhysicsHitReact/wiki/Tips-and-Tricks)
+## Proc Hit React
+* [Overview](https://github.com/Vaei/ProcHitReact/wiki/)
+* [Settings](https://github.com/Vaei/ProcHitReact/wiki/Settings)
+* [Performance](https://github.com/Vaei/ProcHitReact/wiki/Performance)
+* [Debugging](https://github.com/Vaei/ProcHitReact/wiki/Debugging)
+* [Tips & Tricks](https://github.com/Vaei/ProcHitReact/wiki/Tips-and-Tricks)
 
 ## Setup Guides
-* [Add to Third Person Template](https://github.com/Vaei/PhysicsHitReact/wiki/Setup-New-Project)
-* [Extend Hit React Component](https://github.com/Vaei/PhysicsHitReact/wiki/Blueprint-Only-Project)
-* [C++ Usage](https://github.com/Vaei/PhysicsHitReact/wiki/CPP-Usage)
+* [Add to Third Person Template](https://github.com/Vaei/ProcHitReact/wiki/Setup-New-Project)
+* [Extend Hit React Component](https://github.com/Vaei/ProcHitReact/wiki/Blueprint-Only-Project)
+* [C++ Usage](https://github.com/Vaei/ProcHitReact/wiki/CPP-Usage)
 
 ## General Guides
-* [Blend Parameters](https://github.com/Vaei/PhysicsHitReact/wiki/Blend-Parameters)
-* [Ignore Child Bones When Simulating](https://github.com/Vaei/PhysicsHitReact/wiki/Ignore-Child-Bones)
-* [Replicating Hit Reacts](https://github.com/Vaei/PhysicsHitReact/wiki/Replicating-Hit-Reacts)
-* [Specifying the Mesh Component](https://github.com/Vaei/PhysicsHitReact/wiki/Specifying-the-Mesh-Component)
-* [Remap & Blacklist Bones](https://github.com/Vaei/PhysicsHitReact/wiki/Remap-and-Blacklist-Bones)
+* [Blend Parameters](https://github.com/Vaei/ProcHitReact/wiki/Blend-Parameters)
+* [Ignore Child Bones When Simulating](https://github.com/Vaei/ProcHitReact/wiki/Ignore-Child-Bones)
+* [Replicating Hit Reacts](https://github.com/Vaei/ProcHitReact/wiki/Replicating-Hit-Reacts)
+* [Specifying the Mesh Component](https://github.com/Vaei/ProcHitReact/wiki/Specifying-the-Mesh-Component)
+* [Remap & Blacklist Bones](https://github.com/Vaei/ProcHitReact/wiki/Remap-and-Blacklist-Bones)
