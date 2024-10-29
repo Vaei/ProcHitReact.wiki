@@ -3,3 +3,5 @@
 > [!IMPORTANT]
 > Starting from a new Lyra project on UE5.4
 
+Add `ProcHitReact` to the `Plugins` folder in the new Lyra project.
+
