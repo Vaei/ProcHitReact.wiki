@@ -2,9 +2,9 @@
 
 # Where to Apply Hit React
 
-A hit react generally should be applied from the event that resulted in _something happening_, whether that is taking damage, walking into someone, or landing after a long fall.
+Your Hit React should be applied from an event that resulted in _something happening_, whether that is taking damage, walking into someone, or landing after a long fall.
 
-A hit react generally should not be an event all on it's own, but of course this is possible too if you need to do so.
+In situations where replication is involved, those events should still be available to all roles, and contain sufficient data to compute everything the Hit React application requires, whether its via GameplayCues or your own implementation. See [Replicating Hit Reacts](https://github.com/Vaei/ProcHitReact/wiki/Replicating-Hit-Reacts) for details.
 
 # Bone Remapping
 
