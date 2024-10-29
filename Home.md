@@ -34,6 +34,6 @@ This component is added to an actor, and handles the overall processing of Hit R
 
 The core logic processor of individual hit react applications.
 
-### FAlphaInterp
+### FHitReactPhysicsState
 
-A ridiculously powerful interpolation handler struct for all the settings you could possibly want. Used by FHitReact to interpolate blend weights, and UHitReactComponent to toggle the system on and off smoothly.
+A ridiculously powerful and customizable state-based interpolation handler struct with built-in support for Decay. Used by FHitReact to interpolate blend weights.
