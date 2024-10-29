@@ -64,32 +64,3 @@ And now if we PIE, we can see the extra effect of the impulse. This project is V
 
 > [!TIP]
 > We could connect the `Impulse Scalar` with a normalized damage amount, or force applied if that exists in our game, but it doesn't here.
-
-> [!TIP]
-> Consider pairing hit react with hit react animations as well
-> <br>This can add extra flavour on top of your animations
-
-
-
-TODO : Remove
-
-### Gameplay Cue
-
-> [!TIP]
-> A gameplay cue is a cosmetic/visual replicated event from within the ability system
-> <br>They can be triggered by abilities and gameplay effects, and more
-> <br>[Read about them in detail here](https://github.com/tranek/GASDocumentation?tab=readme-ov-file#concepts-gc)
-
-We start with the Axe when playing ActionRPG. When landing a hit, it applies `GE_PlayerAxeMelee`
-
-Open up `GE_PlayerAxeMelee`, add an element to `Gameplay Cues`, set `Magnitude Attribute` to `RPGAttributeSet.Damage`, and the `Gameplay Cue Tags` to `GameplayCue.TakeHit.Melee.Hammer`
-
-Create the folder `Content/GameplayCueNotifies` and create a `GameplayCueNotify_Burst (GCN Burst)` blueprint.
-
-Open it up and change the `Gameplay Cue Tag` to `GameplayCue.TakeHit.Melee.Hammer`
-
-Override `On Burst`. Use `Get Component by Class` on the `Target` to look for `Hit React Component`. If its valid, call `Hit React` on it.
-
-From here, we could do a trace to find the correct bone to hit. Or we could have passed this information to the gameplay cue if we didn't initiate it from a Gameplay Effect. But for the sake of simplicity, we will simply apply a radial impulse to the chest of the actor who got hit.
-
-Its a bit messy showing everything in one place, we would ordinarily make functions to condense the math and add the 
