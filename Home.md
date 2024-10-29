@@ -1,4 +1,4 @@
-# Overview <img align="right" width=256, height=256 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon256.png">
+# Overview <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
 ## Difficulty Level
 > [!TIP]
