@@ -12,6 +12,8 @@
 
 ## Setup Guides
 * [Add to Third Person Template](https://github.com/Vaei/ProcHitReact/wiki/Setup-New-Project)
+* [Add to ActionRPG](https://github.com/Vaei/ProcHitReact/wiki/Setup-Action-RPG)
+* [Add to Lyra](https://github.com/Vaei/ProcHitReact/wiki/Setup-Setup-Lyra)
 * [Extend Hit React Component](https://github.com/Vaei/ProcHitReact/wiki/Blueprint-Only-Project)
 * [C++ Usage](https://github.com/Vaei/ProcHitReact/wiki/CPP-Usage)
 
