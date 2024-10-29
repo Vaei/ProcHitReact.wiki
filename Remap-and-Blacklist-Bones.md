@@ -1,4 +1,4 @@
-# <img align="right" width=128, height=128 src="https://github.com/Vaei/PhysicsHitReact/blob/main/Resources/Icon128.png">
+# <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
 > Sometimes we don't choose a bone specifically, and take it from a `FHitResult` instead
