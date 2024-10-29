@@ -5,7 +5,7 @@
 
 > [!WARNING]
 > You do not need ActionRPG, you should use this as reference only
-> <br>Updating ActionRPG to UE5.4 is not covered
+> <br>Updating ActionRPG to UE5.2 is not covered
 
 Navigate to `Content/Enemy/Enemy_Gruntling_Guardian/`
 
