@@ -1,5 +1,11 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
+# Where to Apply Hit React
+
+A hit react generally should be applied from the event that resulted in _something happening_, whether that is taking damage, walking into someone, or landing after a long fall.
+
+A hit react generally should not be an event all on it's own, but of course this is possible too.
+
 # Bone Remapping
 
 When using a linear impulse, if we get shot in the arm, generally the desired result would be to simulate the `upperarm_l` and apply the impulse to the `hand_l`.
