@@ -8,7 +8,7 @@
 ## Minimum Engine Version
 
 > [!Important]
-> Physics Hit React was built on UE5.2
+> Supports UE5.2+
 
 > [!TIP]
 > However, there is no content, and will likely work with earlier versions
