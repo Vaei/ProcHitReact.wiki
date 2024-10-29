@@ -1,9 +1,9 @@
-# Overview <img align="right" width=128, height=128 src="https://github.com/Vaei/PhysicsHitReact/blob/main/Resources/Icon128.png">
+# Overview <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
 ## Difficulty Level
 > [!TIP]
 > **Incredibly Easy** :relieved:
-> <br>If you can install a plugin, add a component to an actor, then call a function on it, you can use Physics Hit React!
+> <br>If you can install a plugin, add a component to an actor, then call a function on it, you can use ProcHitReact!
 
 ## Minimum Engine Version
 
@@ -18,7 +18,7 @@
 ## Classes
 
 > [!NOTE]
-> There are many other classes and structs used by Physics Hit React, only those responsible for the core functionality are presented here
+> There are many other classes and structs used by ProcHitReact, only those responsible for the core functionality are presented here
 ### HitReactComponent
 
 This component is added to an actor, and handles the overall processing of Hit Reacts. For most users, this is all you need to know about.
