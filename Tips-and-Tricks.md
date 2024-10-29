@@ -4,7 +4,7 @@
 
 A hit react generally should be applied from the event that resulted in _something happening_, whether that is taking damage, walking into someone, or landing after a long fall.
 
-A hit react generally should not be an event all on it's own, but of course this is possible too.
+A hit react generally should not be an event all on it's own, but of course this is possible too if you need to do so.
 
 # Bone Remapping
 
