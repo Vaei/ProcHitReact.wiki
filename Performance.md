@@ -1,4 +1,4 @@
-# <img align="right" width=128, height=128 src="https://github.com/Vaei/PhysicsHitReact/blob/main/Resources/Icon128.png">
+# <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
 ## Disabling Tick
 
@@ -12,4 +12,4 @@ When the state changes to disabled, after interpolating out completes, call `Dea
 If you don't need it to be smooth, just call `Deactivate()`.
 
 ## Profiling
-Physics Hit React implements `TRACE_CPUPROFILER_EVENT_SCOPE()` where appropriate, so you will get meaningful traces to observe in Unreal Insights.
+ProcHitReact implements `TRACE_CPUPROFILER_EVENT_SCOPE()` where appropriate, so you will get meaningful traces to observe in Unreal Insights.
