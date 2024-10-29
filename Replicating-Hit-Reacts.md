@@ -1,4 +1,4 @@
-# <img align="right" width=128, height=128 src="https://github.com/Vaei/PhysicsHitReact/blob/main/Resources/Icon128.png">
+# <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
 # Introduction
 
@@ -37,7 +37,7 @@ For example, if we have a generic hit react that occurs when characters walk int
 
 > [!IMPORTANT]
 > If a hit react is triggered as a result of a gameplay ability, we need this to play on simulated proxies using Gameplay Cues
-> <br>Physics Hit React is fully tested and confirmed functional with Gameplay Cues
+> <br>ProcHitReact is fully tested and confirmed functional with Gameplay Cues
 
 > [!TIP]
 > In the simplest terms, a Gameplay Cue is used to send cosmetic events, and are replicated to simulated proxies by default
