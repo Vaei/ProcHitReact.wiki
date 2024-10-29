@@ -86,3 +86,9 @@ ActorInfo->AbilitySystemComponent->ExecuteGameplayCue(HitReactCueTag, CueParams)
 Blueprint equivalent example:
 
 ![UnrealEditor-Win64-DebugGame_2024-10-26_20-11-05](https://github.com/user-attachments/assets/3a4e25e2-a36b-4074-959d-55f7eba525b1)
+
+# Gameplay Effects
+
+Sometimes we don't want to pass parameters to a GameplayCue, and instigate them from a GameplayEffect instead. Here is an example of how a melee hit could be applied from a GameplayEffect.
+
+![image](https://github.com/user-attachments/assets/9ed32777-83c8-4f38-b572-0222e94694c9)
