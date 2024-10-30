@@ -18,6 +18,16 @@ The take shot profiles are setup more as twitch responses to being shot than act
 
 If you want to substitute actual hit react animations with ProcHitReact, then you may want to make a profile for this purpose. Experiment with the existing profiles and see which one gets you as close to your ideal as possible, and duplicate it or modify it.
 
+# Disabling Hit React
+
+You can smoothly disable the Hit React System globally
+
+Bind to the `OnHitReactToggleStateChanged` event from the `HitReactComponent`. Call `ToggleHitReactSystem()`.
+
+When the state changes, the event will fire. This allows you to respond to the system completing its disable or enable request when working with interpolation.
+
+If you are not using interpolation to disable/enable, you can generally assume it succeeded immediately.
+
 # Bone Remapping
 
 When using a linear impulse, if we get shot in the arm, generally the desired result would be to simulate the `upperarm_l` and apply the impulse to the `hand_l`.
