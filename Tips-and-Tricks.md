@@ -20,7 +20,7 @@ If you want to substitute actual hit react animations with ProcHitReact, then yo
 
 # Disabling Hit React
 
-You can smoothly disable the Hit React System globally
+You can smoothly enable and disable the Hit React System globally.
 
 Bind to the `OnHitReactToggleStateChanged` event from the `HitReactComponent`. Call `ToggleHitReactSystem()`.
 
