@@ -16,8 +16,6 @@
 * [Add to Lyra](https://github.com/Vaei/ProcHitReact/wiki/Setup-Setup-Lyra)
 
 ## General Guides
-* [Extend Hit React Component](https://github.com/Vaei/ProcHitReact/wiki/Blueprint-Only-Project)
-* [C++ Usage](https://github.com/Vaei/ProcHitReact/wiki/CPP-Usage)
 * [Blend Parameters](https://github.com/Vaei/ProcHitReact/wiki/Blend-Parameters)
 * [Ignore Child Bones When Simulating](https://github.com/Vaei/ProcHitReact/wiki/Ignore-Child-Bones)
 * [Replicating Hit Reacts](https://github.com/Vaei/ProcHitReact/wiki/Replicating-Hit-Reacts)
