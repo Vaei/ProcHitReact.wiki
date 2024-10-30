@@ -3,6 +3,8 @@
 > [!IMPORTANT]
 > Starting from a new Lyra project on UE5.4
 
+# Hit React Component
+
 Add `ProcHitReact` to the `Plugins` folder in the new Lyra project. Compile the project. Then open it.
 
 Open `/ShooterCore/Game/B_Hero_ShooterMannequin`
@@ -11,13 +13,35 @@ Add a `HitReact` component
 
 ![image](https://github.com/user-attachments/assets/392fb29f-ae62-4204-b82f-ca4d48d853f1)
 
+# Physics Setup
+
+The physics asset in Lyra is extremely rigid, generally with a mere 10 degrees of freedom. Even if we setup Hit React for it, we would barely notice it doing anything.
+
+Open the physics asset `/Game/Characters/Heroes/Mannequin/Rig/PA_Mannequin`
+
+Create a new constraint profile with significantly higher swing and twist limits.
+
+> [!NOTE]
+> Constraint profile creation is not covered by this guide
+
+We will be using the profile `HitReact.Profile.TakeShot.NoArms`
+
+Select the profile on the `HitReact` component and assign the name of the new constraint profile you just made to the `Constraint Profile` field for `Default Bone Apply Params`.
+
+Set the `Max Blend Weight` to a much higher value as well, at least for testing purposes.
+
+![image](https://github.com/user-attachments/assets/ab568d82-2952-4ed5-9a77-d0cc7ec10516)
+
+
+# Gameplay Cue
+
 Open `/Game/GameplayCueNotifies/GCNL_Character_DamageTaken`
 
-Insert a `Sequence`
+Locate `On Burst` and insert a `Sequence`
 
-![image](https://github.com/user-attachments/assets/fe30c1da-213b-478f-a794-a85e8469fb6c)
+![image](https://github.com/user-attachments/assets/2d480017-d5a4-4f5b-94d4-100610bc6cb0)
 
-Use `Get Component by Class` to get the `Hit React Component` from the `My Target` actor.
+Use `Get Component by Class` to get the `Hit React Component` from the `Target` actor.
 
 > [!TIP]
 > This isn't very performant
@@ -27,7 +51,13 @@ Use `Get Component by Class` to get the `Hit React Component` from the `My Targe
 
 We want to apply the impulse near the bone that was hit, but we offset from it slightly so we don't apply it immediately on top of the bone; we want it to push the bone away from the projectile's vector.
 
-![image](https://github.com/user-attachments/assets/41e42f8f-fd09-4cb2-a9df-71fddf23a0d5)
+![image](https://github.com/user-attachments/assets/43182d90-9389-44c4-a625-dec08b86832d)
+
+For the first test we want to use the `HitReact.Profile.Flop` profile so we can tell if it works at all, before changing to the intended profile `HitReact.Profile.TakeShot.NoArms`
+
+We also apply an `Impulse` of `1500.0` to see the results with certainty, then we can dial it back to a good value later.
+
+![image](https://github.com/user-attachments/assets/86723f96-4de2-4108-b1fa-f580a0985250)
 
 > [!NOTE]
 > All showcase content, and all tutorials, use radial impulses because they are _just so good_
@@ -35,9 +65,8 @@ We want to apply the impulse near the bone that was hit, but we offset from it s
 
 > [!TIP]
 > For your own game, you could consider choosing a profile based on whether we have a weapon or not
-> <br>![image](https://github.com/user-attachments/assets/41a9f2ec-1b95-4cec-9edf-9764ebd796c3)
 
-Lyra does not use `NormalizedMagnitude`, otherwise we could consider connecting it to `ImpulseScalar` on the `HitReact` node. We could do a `NormalizeToRange` instead while considering that the pistol's shot deals 18 damage to the body and a grenade deals about 100 damage for a clean hit. However, that is beyond the scope of this guide.
+Lyra does not use `NormalizedMagnitude`, otherwise we could consider connecting it to `ImpulseScalar` on the `HitReact` node. We could do a `NormalizeToRange` instead while considering that the pistol's shot deals 18 damage to the body, a rifle 12, and a grenade deals about 100 damage for a clean hit. However, that is beyond the scope of this guide.
 
 ## Testing
 
