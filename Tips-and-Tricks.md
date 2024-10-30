@@ -12,6 +12,10 @@ Whether Hit React's defaults work well for you will depend on how your physics a
 
 Adjusting the constraints can make a huge difference. Hit React supports constraint profiles as well as physical animation profiles, if you add a physical animation component to your character.
 
+## Take Shot
+
+The take shot profiles are setup more as twitch responses to being shot than actual hit reacts. If you want to substitute actual hit react animations with ProcHitReact, then you may want to make a profile for this purpose.
+
 # Bone Remapping
 
 When using a linear impulse, if we get shot in the arm, generally the desired result would be to simulate the `upperarm_l` and apply the impulse to the `hand_l`.
