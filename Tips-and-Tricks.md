@@ -8,9 +8,18 @@ In situations where replication is involved, those events should still be availa
 
 # Great Results
 
+## Physics Asset
+
 Whether Hit React's defaults work well for you will depend on how your physics asset is setup. It was setup for the `PA_Mannequin` profile included with Manny and Quinn from the Third Person Template.
 
 Adjusting the constraints can make a huge difference. Hit React supports constraint profiles as well as physical animation profiles, if you add a physical animation component to your character.
+
+## Blend Parameters
+
+> [!TIP]
+> [Read up on Blend Parameters here](https://github.com/Vaei/ProcHitReact/wiki/Blend-Parameters)
+
+Besides the `Blend Time`, one of the most important settings is the `Blend Option`, experiment with curves to see how they behave!
 
 # Disabling Hit React
 
