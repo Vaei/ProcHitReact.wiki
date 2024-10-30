@@ -21,7 +21,7 @@ Open the physics asset `/Game/Characters/Heroes/Mannequin/Rig/PA_Mannequin`
 
 Create a new constraint profile with significantly higher swing and twist limits.
 
-Lyra also has linear constraints unlocked, so select them all `Ctrl+Shift+A` and set all `Linear Limits` to `Locked`
+Lyra also has linear constraints unlocked, so select them all `Ctrl+Shift+A` and set all `Linear Limits` to `Locked`. However, the `pelvis` to `calf_l` and `calf_r` constraints should be unlocked, so select those and set them back to `Free`.
 
 > [!NOTE]
 > Constraint profile creation is not covered by this guide
