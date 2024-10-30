@@ -27,20 +27,3 @@ Bind to the `OnHitReactToggleStateChanged` event from the `HitReactComponent`. C
 When the state changes, the event will fire. This allows you to respond to the system completing its disable or enable request when working with interpolation.
 
 If you are not using interpolation to disable/enable, you can generally assume it succeeded immediately.
-
-# Bone Remapping
-
-When using a linear impulse, if we get shot in the arm, generally the desired result would be to simulate the `upperarm_l` and apply the impulse to the `hand_l`.
-
-We can use bone remapping to achieve this.
-
-On the HitReact component, modify the profile you want to setup for this.
-
-For SimulatedBoneMapping, remap `hand_l` and `lowerarm_l` onto `upperarm_l`
-
-For ImpactBoneMapping, remap `upperarm_l` and `lowerarm_l` onto `hand_l`
-
-Now when getting shot in any of those 3 bones, they will apply the impulse to the `hand_l` and simulate from `upperarm_l`.
-
-> [!TIP]
-> There are plenty of potential variations to this, feel free to experiment!
