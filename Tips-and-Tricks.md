@@ -12,12 +12,6 @@ Whether Hit React's defaults work well for you will depend on how your physics a
 
 Adjusting the constraints can make a huge difference. Hit React supports constraint profiles as well as physical animation profiles, if you add a physical animation component to your character.
 
-## Take Shot
-
-The take shot profiles are setup more as twitch responses to being shot than actual hit reacts. This pairs very well with generic hit react animations.
-
-If you want to substitute actual hit react animations with ProcHitReact, then you may want to make a profile for this purpose. Experiment with the existing profiles and see which one gets you as close to your ideal as possible, and duplicate it or modify it. `HitReact.Profile.BumpPawn` may be a good starting point.
-
 # Disabling Hit React
 
 You can smoothly enable and disable the Hit React System globally.
