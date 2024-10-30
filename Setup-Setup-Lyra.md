@@ -21,10 +21,12 @@ Open the physics asset `/Game/Characters/Heroes/Mannequin/Rig/PA_Mannequin`
 
 Create a new constraint profile with significantly higher swing and twist limits.
 
+Lyra also has linear constraints unlocked, so select them all `Ctrl+Shift+A` and set all `Linear Limits` to `Locked`
+
 > [!NOTE]
 > Constraint profile creation is not covered by this guide
 
-We will be using the profile `HitReact.Profile.TakeShot.NoArms`
+We will be using the profile `HitReact.Profile.TakeShot.NoArms`. This gives us a twitch response.
 
 Select the profile on the `HitReact` component and assign the name of the new constraint profile you just made to the `Constraint Profile` field for `Default Bone Apply Params`.
 
