@@ -14,7 +14,9 @@ Adjusting the constraints can make a huge difference. Hit React supports constra
 
 ## Take Shot
 
-The take shot profiles are setup more as twitch responses to being shot than actual hit reacts. If you want to substitute actual hit react animations with ProcHitReact, then you may want to make a profile for this purpose.
+The take shot profiles are setup more as twitch responses to being shot than actual hit reacts. This pairs very well with generic hit react animations.
+
+If you want to substitute actual hit react animations with ProcHitReact, then you may want to make a profile for this purpose.
 
 # Bone Remapping
 
