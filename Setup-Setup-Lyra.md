@@ -32,6 +32,8 @@ Set the `Max Blend Weight` to a much higher value as well, at least for testing 
 
 ![image](https://github.com/user-attachments/assets/ab568d82-2952-4ed5-9a77-d0cc7ec10516)
 
+> [!TIP]
+> Consider subclass HitReactComponent in your own project to set defaults that suit your needs
 
 # Gameplay Cue
 
@@ -46,8 +48,9 @@ Use `Get Component by Class` to get the `Hit React Component` from the `Target` 
 > [!TIP]
 > This isn't very performant
 > <br>Consider creating an interface that returns the `HitReactComponent`
-> <br>Your interface could even return a `FHitReactParams` and `FHitReactImpulseParams` based on a gameplay tag to support per-character params
-> <br>Alternatively, add `HitReactComponent` in C++ and override `FindComponentByClass` to return it, the same method `ACharacter` uses for returning the `Mesh` without the performance cost
+> <br>Your interface can return a `FHitReactParams` and `FHitReactImpulseParams` based on a gameplay tag to support per-character params
+> <br>Alternatively, add `HitReactComponent` in C++ and override `FindComponentByClass` to return it
+> <br>This is the same method `ACharacter` uses for returning the `Mesh` without the performance cost
 
 We want to apply the impulse near the bone that was hit, but we offset from it slightly so we don't apply it immediately on top of the bone; we want it to push the bone away from the projectile's vector.
 
@@ -81,3 +84,7 @@ In `World Settings`, set `GameMode Override` to `B_LyraGameMode` and `Default Ga
 Use the settings highlighted in blue to play in the editor with 2 players.
 
 ![image](https://github.com/user-attachments/assets/a3396fab-3269-4ea0-af56-2baa5482fa59)
+
+When we shoot the other player using the `HitReact.Profile.Flop` we can see that it is working as expected
+
+![image](https://github.com/user-attachments/assets/b2071ebf-f93b-4b3a-8be9-759d84fcb029)
