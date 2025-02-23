@@ -1,7 +1,6 @@
 # Navigation
 
 * [Change Log](https://github.com/Vaei/ProcHitReact?tab=readme-ov-file#changelog)
-* [Example Projects](https://github.com/Vaei/ProcHitReact/wiki/Example-Projects)
 
 ## Proc Hit React
 * [Overview](https://github.com/Vaei/ProcHitReact/wiki/)
