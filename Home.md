@@ -3,37 +3,30 @@
 ## Difficulty Level
 > [!TIP]
 > **Incredibly Easy** :relieved:
-> <br>Add a component, and call `HitReact` -- Easy!
+> <br>Add a component, assign the `AvailableProfiles` you want to use, and call `HitReact()` -- Easy!
 
 ## Minimum Engine Version
 
 > [!Important]
 > Supports UE5.2+
 
-> [!TIP]
-> However, there is no content, and will likely work with earlier versions
-
-> [!WARNING]  
-> Earlier versions have not been tested
 ## Classes
 
 > [!NOTE]
 > There are many other classes and structs used by ProcHitReact, only those responsible for the core functionality are presented here
-### HitReactComponent
+
+### UHitReact
 
 This component is added to an actor, and handles the overall processing of Hit Reacts. For most users, this is all you need to know about.
-
-> [!IMPORTANT]
-> For most users, this is the only part of the system you need to be aware of
 
 > [!TIP]
 > This component's details panels has a lot of properties you can customize
 > <br>You can subclass to implement further functionality or override existing functionality
 
-### FHitReact
+### FHitReactPhysics
 
 The core logic processor of individual hit react applications.
 
 ### FHitReactPhysicsState
 
-A ridiculously powerful and customizable state-based interpolation handler struct with built-in support for Decay. Used by FHitReact to interpolate blend weights.
+A powerful and customizable state-based interpolation handler struct. Used by FHitReactPhysics to interpolate blend weights.
