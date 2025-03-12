@@ -8,7 +8,7 @@
 ## Minimum Engine Version
 
 > [!Important]
-> Supports UE5.2+
+> Supports UE5.3+
 
 ## Classes
 
