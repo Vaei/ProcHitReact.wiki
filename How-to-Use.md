@@ -13,7 +13,7 @@
 
 Create a Plugins folder in your project directory if it does not already exist.
 
-Use `git clone https://github.com/Vaei/TurnInPlace.git` and clone it into this `Plugins` folder.
+Use `git clone https://github.com/Vaei/ProcHitReact.git` and clone it into this `Plugins` folder.
 
 Right click your .uproject (not the .uplugin) and `Generate Visual Studio project files`.
 
