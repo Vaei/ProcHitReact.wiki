@@ -5,48 +5,33 @@
 
 > [!WARNING]
 > You do not need ActionRPG, you should use this as reference only
-> <br>Updating ActionRPG to UE5.2 is not covered
+> <br>Updating ActionRPG to UE5.3 is not covered
+> <br>[This guide may help you](https://dev.epicgames.com/community/learning/tutorials/d8Ra/unreal-engine-updating-action-rpg-from-ue4-to-ue5)
 
-Navigate to `Content/Enemy/Enemy_Gruntling_Guardian/`
+> [!NOTE]
+> This guide assumes you have installed the HitReact plugin to ActionRPG and enabled it before starting
 
-Open `SK_Exodus_Gruntling_PhysicsAsset` for reference.
+Open `Content/Enemy/Enemy_Gruntling_Guardian/SK_Exodus_Gruntling_PhysicsAsset` for reference.
 
-Set `Show All Bones`
+## Create a profile
 
-![image](https://github.com/user-attachments/assets/a7e6dfd0-48d4-4914-b5c8-c96ef8a15cb5)
+Create a new Data Asset from `UHitReactProfile` and call it `HRP_EnemyCharacter`.
 
-Navigate to `Content/Blueprints/`
+To make it very noticeable, set `BlendHoldTime` to `0.3` and `MaxBlendWeight` to `1.0`. Save the new profile.
 
-Open `BP_EnemyCharacter` and add `HitReact` component.
+## Add the component
 
-![image](https://github.com/user-attachments/assets/263defc0-1832-40de-8924-f168b91996f5)
+Open `Content/Blueprints/BP_EnemyCharacter` and add a `HitReact` component.
 
-Select `HitReact` component and clear all `Profiles`
+Select the new `HitReact` component and add `HRP_EnemyCharacter` to the `AvailableProfiles` array.
 
-![image](https://github.com/user-attachments/assets/7923abcb-7803-4d05-a715-fd77ddce5419)
+## Blacklist root and pelvis
 
-Add a new profile. Set it to `HitReact.Profile.Default`
-
-![image](https://github.com/user-attachments/assets/d3333fbf-9706-46ac-b1d8-d0b21806467a)
-
-Expand `Value`, then `Simulated Bone Mapping`.
-
-We can see the root bone is `b_MF_Root`, so add it to `BlacklistBones`.
-
-Clear the `Remap Bones`. Then add an entry for the `b_MF_Pelvis` and remap it to `b_MF_Spine_01`
-
-> [!WARNING]
-> We must remap the pelvis, otherwise it will offset the entire mesh
-> <br>And we must blacklist the root for the same reason
-
-And now, look at the physics asset, any bones without a shape that we may want to simulate should be remapped to one with a shape.
+Simulating root never makes sense, and simulating the pelvis means every single body gets simulated which is rarely what we want. Clear the existing `BlacklistedBones` array and add `b_MF_Root` and `b_MF_Pelvis` to this array.
 
 > [!TIP]
-> If they don't have a shape, then we probably can't hit them with a trace or sweep
-> <br>We do this if we expect to be able to specify a bone name that doesn't actually have a shape
-> <br>We could skip this entirely, but it would be sensible to add the spine
-
-Add an entry to `Remap Bones` for `b_MF_Spine_02` and remap it to `b_MF_Spine_03`
+> If you attempt to simulate the pelvis, it will simulate the closest spine bone instead
+> <br>It does not fail to apply a hit react just because its blacklisted!
 
 ## Testing
 
