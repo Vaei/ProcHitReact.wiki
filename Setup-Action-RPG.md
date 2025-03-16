@@ -45,7 +45,7 @@ We are going to apply a radial impulse slightly in front of the character's ches
 
 ![UnrealEditor_2025-03-17_12-34-39](https://github.com/user-attachments/assets/d97ff829-9b91-4df4-9f14-1ec6d2cfcd5a)
 
-## PIE
+## Conclusion
 
 And now if we PIE, we can see the extra effect of the impulse.
 
