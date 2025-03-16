@@ -49,8 +49,12 @@ We are going to apply a radial impulse slightly in front of the character's ches
 
 And now if we PIE, we can see the extra effect of the impulse.
 
+> [!IMPORTANT]
+> The physics asset is very stiff so results are not pronounced
+> <br>Recommend editing `Content/Enemy/Enemy_Gruntling_Guardian/Enemy_Gruntling_Guardian_PhysicsAsset`
+
 > [!NOTE]
-> This project is VFX heavy with camera shake, so the result can be hard to see.
+> This project is VFX heavy with camera shake, so the result can be hard to see
 
 > [!TIP]
-> We could connect the `Impulse Scalar` with a normalized damage amount, or force applied if that exists in our game, but it doesn't here.
+> We could connect the `Impulse Scalar` with a normalized damage amount, or force applied if that exists in our game, but it doesn't here
