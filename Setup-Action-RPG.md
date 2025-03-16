@@ -2,6 +2,7 @@
 
 > [!IMPORTANT]
 > For demonstrating ProcHitReact implementation for a Non-Unreal Skeleton
+> <br>And for adding flavour to existing hit react _animations_
 
 > [!WARNING]
 > You do not need ActionRPG, you should use this as reference only
@@ -35,17 +36,23 @@ Simulating root never makes sense, and simulating the pelvis means every single 
 
 ## Testing
 
-The enemies have hit react animations already. We can still leverage ProcHitReact to add flavour.
+> [!TIP]
+> The enemies have hit react animations already. We can still leverage ProcHitReact to add flavour.
 
-Open up `NPC_GoblinBP` and find the `Event On Damaged`. We can reuse a lot of this for HitReact
+Open `Content/Blueprints/NPC/NPC_GoblinBP` and find the `Event On Damaged`. We can reuse a lot of this for HitReact
 
 After the `Set Actor Rotation` node, call `HitReact()` on the `HitReact` component.
 
 We are going to apply a radial impulse slightly in front of the character's chest, to push it's body back.
 
-![image](https://github.com/user-attachments/assets/bd4c4cf5-3cc3-4e6d-a7a9-250c628e1462)
+![UnrealEditor_2025-03-17_12-34-39](https://github.com/user-attachments/assets/d97ff829-9b91-4df4-9f14-1ec6d2cfcd5a)
 
-And now if we PIE, we can see the extra effect of the impulse. This project is VFX heavy with camera shake, so the result can be hard to see.
+## PIE
+
+And now if we PIE, we can see the extra effect of the impulse.
+
+> [!NOTE]
+> This project is VFX heavy with camera shake, so the result can be hard to see.
 
 > [!TIP]
 > We could connect the `Impulse Scalar` with a normalized damage amount, or force applied if that exists in our game, but it doesn't here.
