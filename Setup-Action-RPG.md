@@ -12,8 +12,6 @@
 > [!NOTE]
 > This guide assumes you have installed the HitReact plugin to ActionRPG and enabled it before starting
 
-Open `Content/Enemy/Enemy_Gruntling_Guardian/SK_Exodus_Gruntling_PhysicsAsset` for reference.
-
 ## Create a profile
 
 Create a new Data Asset from `UHitReactProfile` and call it `HRP_EnemyCharacter`.
