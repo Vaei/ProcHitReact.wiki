@@ -7,6 +7,7 @@
 * [How to Use](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use)
 * [Misc. Setup](https://github.com/Vaei/ProcHitReact/wiki/Misc.-Setup)
 * [Profile Setup](https://github.com/Vaei/ProcHitReact/wiki/Profile-Setup)
+* [Hit Reaction Recipe](https://github.com/Vaei/ProcHitReact/wiki/Hit-Reaction-Recipe)
 
 ## Technical
 * [Performance](https://github.com/Vaei/ProcHitReact/wiki/Performance)
