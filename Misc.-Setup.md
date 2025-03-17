@@ -12,13 +12,6 @@ Whether Hit React's defaults work well for you will depend on how your physics a
 
 Adjusting the constraints can make a huge difference. Hit React supports constraint profiles as well as physical animation profiles, if you add a physical animation component to your character.
 
-# Blend Parameters
-
-> [!TIP]
-> [Read up on Blend Parameters here](https://github.com/Vaei/ProcHitReact/wiki/Blend-Parameters)
-
-Besides the `Blend Time`, one of the most important settings is the `Blend Option`, experiment with curves to see how they behave!
-
 # Disabling Hit React
 
 HitReact can be globally disabled, either immediately and fully, or with interpolation.
