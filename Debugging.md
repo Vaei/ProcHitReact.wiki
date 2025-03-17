@@ -2,6 +2,9 @@
 
 # CVars
 
+> [!IMPORTANT]
+> Debugging the outcome of a HitReact generally involves using CVars to see what is going on under the hood
+
 ## Debug String Drawing
 
 ### `p.HitReact.Debug.Result`
