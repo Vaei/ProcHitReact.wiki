@@ -21,7 +21,11 @@ Besides the `Blend Time`, one of the most important settings is the `Blend Optio
 
 # Disabling Hit React
 
-You can smoothly enable and disable the Hit React System globally.
+HitReact can be globally disabled, either immediately and fully, or with interpolation.
+
+You can fully disable the HitReact system by overriding `UHitReact::CanHitReact()`. This will apply instantly and will cause any in-progress hit reacts to snap. This method of disabling is generally intended for something that is irrelevant or entirely dormant or fully deactivated.
+
+In most cases you probably want to smoothly enable and disable the Hit React System globally.
 
 Bind to the `OnHitReactToggleStateChanged` event from the `HitReactComponent`. Call `ToggleHitReactSystem()`.
 
