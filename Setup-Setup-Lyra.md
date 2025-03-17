@@ -1,7 +1,7 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> This guide shows how to set up HitReacts that trigger from Gameplay Cues
+> This guide shows how to set up HitReacts that trigger from [Gameplay Cues](https://github.com/tranek/GASDocumentation?tab=readme-ov-file#concepts-gc)
 > <br>Gameplay Cues are designed for visual effects that are replicated to everyone
 > <br>They contain the data necessary to trigger a hit react making them the ideal trigger location
 
