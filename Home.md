@@ -3,7 +3,7 @@
 ## Difficulty Level
 > [!TIP]
 > **Incredibly Easy** :relieved:
-> <br>Add a component, assign the `AvailableProfiles` you want to use, and call `HitReact()` -- Easy!
+> <br>Add a component, assign the `AvailableProfiles` you want to use, and call `HitReact()` on it -- Too easy!
 
 ## Minimum Engine Version
 
