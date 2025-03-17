@@ -1,7 +1,12 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
 > [!IMPORTANT]
-> Starting from a new Lyra project on UE5.4
+> This guide shows how to set up HitReacts that trigger from Gameplay Cues
+> <br>Gameplay Cues are designed for visual effects that are replicated to everyone
+> <br>They contain the data necessary for us to trigger a hit react making them the ideal place in most production-tier games
+
+> [!NOTE]
+> This guide assumes you have [installed the HitReact plugin](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use) to ActionRPG and enabled it before starting
 
 # Hit React Component
 
@@ -31,30 +36,24 @@ Lyra also has linear constraints unlocked, so select them all `Ctrl+Shift+A` and
 
 We will be using the `HRP_Shot` profile. This gives us a response when we get shot that layers over the existing hit reaction animations.
 
-Select the profile on the `HitReact` component and assign the name of the new constraint profile you just made to the `Constraint Profile` field for `Default Bone Apply Params`.
+Either modify `HRP_Shot` directly, or duplicate it, and assign the new constraint profile you just made to the `ConstraintProfile` property.
 
-Set the `Max Blend Weight` to a much higher value as well, at least for testing purposes.
-
-![image](https://github.com/user-attachments/assets/ab568d82-2952-4ed5-9a77-d0cc7ec10516)
-
-> [!TIP]
-> Consider subclass HitReactComponent in your own project to set defaults that suit your needs
+Set the `MaxBlendWeight` to `1.0` temporarily for testing purposes.
 
 # Gameplay Cue
 
-Open `/Game/GameplayCueNotifies/GCNL_Character_DamageTaken`
+Open `Content/GameplayCueNotifies/GCNL_Character_DamageTaken`
 
 Locate `On Burst` and insert a `Sequence`
 
 ![image](https://github.com/user-attachments/assets/2d480017-d5a4-4f5b-94d4-100610bc6cb0)
 
-Use `Get Component by Class` to get the `Hit React Component` from the `Target` actor.
+Use `Get Component by Class` to get the `UHitReact` component from the `Target` actor.
 
 > [!TIP]
-> This isn't very performant
-> <br>Consider creating an interface that returns the `HitReactComponent`
-> <br>Your interface can return a `FHitReactParams` and `FHitReactImpulseParams` based on a gameplay tag to support per-character params
-> <br>Alternatively, add `HitReactComponent` in C++ and override `FindComponentByClass` to return it
+> This isn't very performant!
+> <br>Consider creating an interface that returns the `UHitReact` component if working in Blueprint
+> <br>If working in C++ then override `FindComponentByClass` to return the `UHitReact` component
 > <br>This is the same method `ACharacter` uses for returning the `Mesh` without the performance cost
 
 We want to apply the impulse near the bone that was hit, but we offset from it slightly so we don't apply it immediately on top of the bone; we want it to push the bone away from the projectile's vector.
