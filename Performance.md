@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/0057ee13-6ee3-4c71-8cda-728124f0381e
 
 Roughly ~60 hit reacts applied simultaneously, all of which modify the blend weights of each bone below the simulated bone ( `spine_03` )
 
-The result is ~200μs
+The result is ~200μs on the heaviest frames
 
 ![UnrealInsights_2025-03-14_12-03-04](https://github.com/user-attachments/assets/fa7a912e-643d-4305-816b-642271f731c2)
 
