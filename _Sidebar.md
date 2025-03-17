@@ -5,10 +5,10 @@
 ## Proc Hit React
 * [Overview](https://github.com/Vaei/ProcHitReact/wiki/)
 * [How to Use](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use)
+* [Setup](https://github.com/Vaei/ProcHitReact/wiki/Further-Setup)
 * [Parameters](https://github.com/Vaei/ProcHitReact/wiki/Parameters)
 * [Performance](https://github.com/Vaei/ProcHitReact/wiki/Performance)
 * [Debugging](https://github.com/Vaei/ProcHitReact/wiki/Debugging)
-* [Further Setup](https://github.com/Vaei/ProcHitReact/wiki/Tips-and-Tricks)
 * [Limitations](https://github.com/Vaei/ProcHitReact/wiki/Limitations)
 
 ## Setup Guides
