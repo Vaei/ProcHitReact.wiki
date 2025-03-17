@@ -6,15 +6,13 @@ Your Hit React should be applied from an event that resulted in _something happe
 
 In situations where replication is involved, those events should still be available to all roles, and contain sufficient data to compute everything the Hit React application requires, whether its via GameplayCues or your own implementation. See [Replicating Hit Reacts](https://github.com/Vaei/ProcHitReact/wiki/Replicating-Hit-Reacts) for details.
 
-# Great Results
-
-## Physics Asset
+# Physics Asset
 
 Whether Hit React's defaults work well for you will depend on how your physics asset is setup. It was setup for the `PA_Mannequin` profile included with Manny and Quinn from the Third Person Template.
 
 Adjusting the constraints can make a huge difference. Hit React supports constraint profiles as well as physical animation profiles, if you add a physical animation component to your character.
 
-## Blend Parameters
+# Blend Parameters
 
 > [!TIP]
 > [Read up on Blend Parameters here](https://github.com/Vaei/ProcHitReact/wiki/Blend-Parameters)
