@@ -31,13 +31,7 @@ Draw debug string showing the number of hit reacts currently in effect
 
 0: Disable, 1: Enable, 2: Enable except for dedicated servers, 3: Enable local player only
 
-## System
-
-### `p.HitReact.Disabled`
-
-If true, disable hit react globally.
-
-0: Do nothing, 1: Disable hit react
+## Debug Shape Drawing
 
 ### `p.HitReact.Draw`
 
@@ -50,3 +44,11 @@ Optionally draw debug shapes when hit reactions are applied. Green for Linear. Y
 Scale the radial radius when drawing the shape
 
 Takes a float value. Default `0.05f`
+
+## System
+
+### `p.HitReact.Disabled`
+
+If true, disable hit react globally.
+
+0: Do nothing, 1: Disable hit react
