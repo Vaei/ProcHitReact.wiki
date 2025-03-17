@@ -17,7 +17,7 @@ Browse this Wiki using the sidebar to learn how to make use of ProcHitReact.
 > [!Important]
 > Supports UE5.3+
 
-## Recipe
+## Hit Reaction System Recipe
 
 > [!TIP]
 > Generally to build a complete hit reaction system you require multiple 'ingredients' to get a good result
