@@ -87,6 +87,9 @@ Use the settings highlighted in blue to play in the editor with 2 players.
 
 ![image](https://github.com/user-attachments/assets/a3396fab-3269-4ea0-af56-2baa5482fa59)
 
-When we shoot the other player using the `HitReact.Profile.Flop` we can see that it is working as expected
+When we shoot the other player we can see that it is working as expected
+
+> [!TIP]
+> Shoot a leg if you're unsure, they are very noticeable!
 
 ![image](https://github.com/user-attachments/assets/b2071ebf-f93b-4b3a-8be9-759d84fcb029)
