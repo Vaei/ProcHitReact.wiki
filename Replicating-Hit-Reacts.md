@@ -1,6 +1,6 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
-TODO outdated screenshots
+TODO outdated screenshots and information
 
 # Introduction
 
@@ -9,13 +9,11 @@ TODO outdated screenshots
 
 > [!TIP]
 > All pertinent types have network serialization built in and are capable of being replicated
+> <br>If we want to send all of the data required to call `UHitReact::HitReactTrigger()` or the impulse-specific version such as `UHitReact::HitReactTrigger_Radial()` then all we need to do is replicate `FHitReactTrigger`
 
-If we want to send all of the data required to call `UHitReactComponent::HitReact()` then all we need to do is replicate `FHitReactApplyParams`, because `HitReact()` takes that data, and nothing more and nothing less.
-
-> [!WARNING]
-> However, sending all of this data could potentially be heavy
-> <br>Consider exposing this struct somewhere persistent during editor time
-> <br>Then simply send the event to play the hit pertaining to that data
+> [!CAUTION]
+> Sending all of this data could potentially be heavy
+> <br>Generally there should be no need for it because hit reacts should typically occur from events that are already replicated or even predicted
 
 # Implementation
 
@@ -88,9 +86,3 @@ ActorInfo->AbilitySystemComponent->ExecuteGameplayCue(HitReactCueTag, CueParams)
 Blueprint equivalent example:
 
 ![UnrealEditor-Win64-DebugGame_2024-10-26_20-11-05](https://github.com/user-attachments/assets/3a4e25e2-a36b-4074-959d-55f7eba525b1)
-
-# Gameplay Effects
-
-Sometimes we don't want to pass parameters to a GameplayCue, and instigate them from a GameplayEffect instead. Here is an example of how a melee hit could be applied from a GameplayEffect.
-
-![image](https://github.com/user-attachments/assets/9ed32777-83c8-4f38-b572-0222e94694c9)
