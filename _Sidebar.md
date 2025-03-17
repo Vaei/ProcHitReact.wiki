@@ -7,7 +7,6 @@
 * [How to Use](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use)
 * [Misc. Setup](https://github.com/Vaei/ProcHitReact/wiki/Misc.-Setup)
 * [Profile Setup](https://github.com/Vaei/ProcHitReact/wiki/Profile-Setup)
-* [Parameters](https://github.com/Vaei/ProcHitReact/wiki/Parameters)
 * [Performance](https://github.com/Vaei/ProcHitReact/wiki/Performance)
 * [Debugging](https://github.com/Vaei/ProcHitReact/wiki/Debugging)
 * [Limitations](https://github.com/Vaei/ProcHitReact/wiki/Limitations)
