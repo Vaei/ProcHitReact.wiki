@@ -18,3 +18,7 @@ The result is ~200μs on the heaviest frames
 > [!NOTE]
 > Typical general use of HitReact is ~150-300μs per tick
 > <br>However, this cost is entirely removed when no HitReact is currently active
+
+> [!WARNING]
+> These tests were performed in editor and not in packaged builds
+> <br>Packaged builds should incur notably cheaper frame costs
