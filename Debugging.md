@@ -5,7 +5,7 @@
 > [!IMPORTANT]
 > Debugging the outcome of a HitReact generally involves using CVars to see what is going on under the hood
 
-## Debug String Drawing
+## Debug Strings
 
 ### `p.HitReact.Debug.Result`
 
@@ -31,7 +31,7 @@ Draw debug string showing the number of hit reacts currently in effect
 
 0: Disable, 1: Enable, 2: Enable except for dedicated servers, 3: Enable local player only
 
-## Debug Shape Drawing
+## Debug Shapes
 
 ### `p.HitReact.Draw`
 
