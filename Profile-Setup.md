@@ -36,6 +36,13 @@ However, you can modify the applied result of those 3 states by a `Mode` curve w
 
 # Bones
 
+`BoneOverrides` is identical to the property found in Bone Data, make sure that you are editing this in the right place! Both of these overrides get appended together when a HitReact is applied. If the values you enter into `BoneOverrides` is consistent with the application of the profile, you should set it here, however if you want to be able to change the `BoneOverrides` during runtime then pass it through with BoneData instead.
+
+> [!TIP]
+> For example a character not simulating arm bones while holding a weapon should go in BoneData and not in the Profile
+
+`RemapSimulatedBones` allows you to change the passed in `SimulatedBoneName` to anything else. This is particularly useful if using an `FHitResult` to simulate the bone that was hit but you want specific bones to simulate elsewhere, e.g. remap the `hand_l` and `lowerarm_l` to `upperarm_l` so the entire arm simulated when the hand is hit.
+
 # Physics
 
 You can assign a `PhysicalAnimProfile` and `ConstraintProfile` here. Both are optional. When HitReact is triggered with this profile, it will directly set these on the mesh; there is no additive blending between these profiles at all, they override the previous application.
@@ -47,3 +54,5 @@ You can assign a `PhysicalAnimProfile` and `ConstraintProfile` here. Both are op
 `Cooldown` is a cooldown factored for reapplications of _this profile only_, if you want to set a cooldown for all profiles then you can change `Cooldown` on the hit react component itself
 
 `MaxBlendHandling` is a performance optimization that can sacrifice quality in edge-cases where too many hit reacts are already active. If it is not `Disabled` you can specify the `MaxActiveBlends`. If the total number of running HitReacts exceeds this number, then the `MaxBlendHandling` option will be applied. `Blocked` means the hit react cannot be applied at all. `Impulse Only` means the hit react cannot be applied, but it will still apply an impulse that will affect the mesh that is already simulating due to other hit reacts.
+
+`LOD Threshold` is a performance optimization that prevents the application of HitReacts when the character is too far away.
