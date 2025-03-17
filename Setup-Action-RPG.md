@@ -10,7 +10,7 @@
 > <br>[This guide may help you](https://dev.epicgames.com/community/learning/tutorials/d8Ra/unreal-engine-updating-action-rpg-from-ue4-to-ue5)
 
 > [!NOTE]
-> This guide assumes you have installed the HitReact plugin to ActionRPG and enabled it before starting
+> This guide assumes you have [installed the HitReact plugin](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use) to ActionRPG and enabled it before starting
 
 ## Create a profile
 
