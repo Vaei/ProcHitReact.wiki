@@ -10,7 +10,7 @@ In situations where replication is involved, those events should still be availa
 
 Whether Hit React's defaults work well for you will depend on how your physics asset is setup. It was setup for the `PA_Mannequin` profile included with Manny and Quinn from the Third Person Template.
 
-Adjusting the constraints can make a huge difference. Hit React supports constraint profiles as well as physical animation profiles, if you add a physical animation component to your character.
+Adjusting the constraints can make a huge difference. Hit React supports constraint profiles as well as physical animation profiles, if you add a physical animation component to your character, however you should [be aware of the limitations](https://github.com/Vaei/ProcHitReact/wiki/Limitations#physical-animation-profiles--constraint-profiles).
 
 # Disabling Hit React
 
