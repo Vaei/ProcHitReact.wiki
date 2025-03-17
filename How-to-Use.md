@@ -20,8 +20,8 @@ TODO usage instructions post-install (same as third person?)
 
 Download the version that corresponds to the engine version you are using.
 
-[Download for 5.5 TODO](https://drive.google.com/file/d/1lkC3irTlJ5MD4phbIQhuniCTd9gJjDK2/view?usp=sharing) or 
-[Download for 5.4 TODO](2)
+[Download for 5.5](https://drive.google.com/file/d/1lkC3irTlJ5MD4phbIQhuniCTd9gJjDK2/view?usp=sharing) or 
+[Download for 5.4](https://drive.google.com/file/d/1C5JPfTFLQJEX7HbkJo1H1bOvi6Erqlsw/view?usp=sharing)
 
 Create a `Plugins` folder in your project directory, or you can create it in your Engine's `Plugins\Marketplace` folder if you would prefer to install to the engine instead. Extract the plugin from the zip file into this folder.
 
