@@ -3,18 +3,16 @@
 > [!IMPORTANT]
 > This guide shows how to set up HitReacts that trigger from Gameplay Cues
 > <br>Gameplay Cues are designed for visual effects that are replicated to everyone
-> <br>They contain the data necessary for us to trigger a hit react making them the ideal place in most production-tier games
+> <br>They contain the data necessary to trigger a hit react making them the ideal trigger location
 
 > [!NOTE]
-> This guide assumes you have [installed the HitReact plugin](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use) to ActionRPG and enabled it before starting
+> This guide assumes you have [installed the HitReact plugin](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use) to Lyra and enabled it before starting
 
 # Hit React Component
 
-Add `ProcHitReact` to the `Plugins` folder in the new Lyra project. Compile the project. Then open it.
-
 Open `ShooterCore/Game/B_Hero_ShooterMannequin`
 
-Add a `BP_HitReact` component
+Add a `BP_HitReact` component and rename it to `HitReact`
 
 > [!TIP]
 > The blueprint version is already setup for UE5 Manny and Quinn
