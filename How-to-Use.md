@@ -23,7 +23,7 @@ Download the version that corresponds to the engine version you are using.
 [Download for 5.5 TODO](1) or 
 [Download for 5.4 TODO](2)
 
-Create a Plugins folder in your project directory, or you can create it in your Engine's `Plugins\Marketplace` folder. Extract the plugin from the zip file into this folder.
+Create a `Plugins` folder in your project directory, or you can create it in your Engine's `Plugins\Marketplace` folder. Extract the plugin from the zip file into this folder.
 
 When you load your project, open the Plugins browser, and enable `ProcHitReact` then restart the editor.
 
