@@ -2,7 +2,9 @@
 
 # Installation
 
-> [!IMPORTANT]
+TODO usage instructions post-install (same as third person?)
+
+> [!TIP]
 > After completing the installation use the [Third Person Template](https://github.com/Vaei/ProcHitReact/wiki/Setup-New-Project) guide for further instructions
 
 ## Pre-Compiled Binaries
