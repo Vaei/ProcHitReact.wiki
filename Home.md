@@ -1,5 +1,12 @@
 # Overview <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
+> [!IMPORTANT]
+> Procedural physics-driven hit reactions for skeletal meshes!
+
+Browse this Wiki using the sidebar to learn how to make use of ProcHitReact.
+
+[About the Author](https://vaei.github.io/)
+
 ## Difficulty Level
 > [!TIP]
 > **Incredibly Easy** :relieved:
