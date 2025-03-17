@@ -32,9 +32,6 @@ Of course there are also plenty of cases where ProcHitReact alone can give great
 
 This could be a long and complex topic, so the only goal here is to get you thinking about how to build a great system, and ProcHitReact provides the most complex of those ingredients for you.
 
-## Structure
-
-![firefox_2025-03-17_14-13-35](https://github.com/user-attachments/assets/f8154e57-2fb5-4964-9563-2baa86c18173)
 
 ## Classes
 
@@ -56,3 +53,7 @@ The core logic processor of individual hit react applications.
 ### FHitReactPhysicsState
 
 A powerful and customizable state-based interpolation handler struct. Used by FHitReactPhysics to interpolate blend weights.
+
+## Structure
+
+![firefox_2025-03-17_14-13-35](https://github.com/user-attachments/assets/f8154e57-2fb5-4964-9563-2baa86c18173)
