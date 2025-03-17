@@ -10,6 +10,10 @@
 > [!Important]
 > Supports UE5.3+
 
+## Structure
+
+![firefox_2025-03-17_14-13-35](https://github.com/user-attachments/assets/f8154e57-2fb5-4964-9563-2baa86c18173)
+
 ## Classes
 
 > [!NOTE]
@@ -19,9 +23,9 @@
 
 This component is added to an actor, and handles the overall processing of Hit Reacts. For most users, this is all you need to know about.
 
-> [!TIP]
-> This component's details panels has a lot of properties you can customize
-> <br>You can subclass to implement further functionality or override existing functionality
+The details panels has properties you use to customize the global Hit React behaviour and make profiles or bone data available for use.
+
+You can subclass to implement further functionality or override existing functionality.
 
 ### FHitReactPhysics
 
