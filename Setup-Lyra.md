@@ -8,6 +8,12 @@
 > [!NOTE]
 > This guide assumes you have [installed the HitReact plugin](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use) to Lyra and enabled it before starting
 
+# ShooterCore
+
+ShooterCore needs to enable the plugin specifically itself as well, open `ShooterCore.uplugin` and enable ProcHitReact
+
+![rider64_2025-03-17_22-18-05](https://github.com/user-attachments/assets/9e599048-4953-4e0d-958a-54efc6a50a91)
+
 # Hit React Component
 
 Open `ShooterCore/Game/B_Hero_ShooterMannequin`
@@ -56,22 +62,16 @@ Use `Get Component by Class` to get the `UHitReact` component from the `Target` 
 
 We want to apply the impulse near the bone that was hit, but we offset from it slightly so we don't apply it immediately on top of the bone; we want it to push the bone away from the projectile's vector.
 
-![image](https://github.com/user-attachments/assets/43182d90-9389-44c4-a625-dec08b86832d)
+We also apply a large testing `Impulse` of `1500.0` to see the results with certainty, then we can dial it back to a good value later.
 
-For the first test we want to use the `HitReact.Profile.Flop` profile so we can tell if it works at all, before changing to the intended profile `HitReact.Profile.TakeShot.NoArms`
-
-We also apply an `Impulse` of `1500.0` to see the results with certainty, then we can dial it back to a good value later.
-
-![image](https://github.com/user-attachments/assets/86723f96-4de2-4108-b1fa-f580a0985250)
+![UnrealEditor_2025-03-17_22-29-38](https://github.com/user-attachments/assets/fe42f657-b426-4d59-b7d1-b55d25ef0573)
 
 > [!NOTE]
 > All showcase content, and all tutorials, use radial impulses because they are _just so good_
 > <br>You can use Linear Impulses and Angular Impulses too, so feel free to experiment
 
 > [!TIP]
-> For your own game, you could consider choosing a profile based on whether we have a weapon or not
-
-Lyra does not use `NormalizedMagnitude`, otherwise we could consider connecting it to `ImpulseScalar` on the `HitReact` node. We could do a `NormalizeToRange` instead while considering that the pistol's shot deals 18 damage to the body, a rifle 12, and a grenade deals about 100 damage for a clean hit. However, that is beyond the scope of this guide.
+> Lyra does not use `NormalizedMagnitude`, otherwise we could consider connecting it to `ImpulseScalar` on the `HitReact` node. We could do a `NormalizeToRange` instead while considering that the pistol's shot deals 18 damage to the body, a rifle 12, and a grenade deals about 100 damage for a clean hit. However, that is beyond the scope of this guide.
 
 ## Testing
 
