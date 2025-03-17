@@ -19,5 +19,5 @@
 * [Add to Lyra](https://github.com/Vaei/ProcHitReact/wiki/Setup-Setup-Lyra)
 
 ## General Guides
-* [Replicating Hit Reacts](https://github.com/Vaei/ProcHitReact/wiki/Replicating-Hit-Reacts)
 * [Specifying the Mesh Component](https://github.com/Vaei/ProcHitReact/wiki/Specifying-the-Mesh-Component)
+* [Replicating Hit Reacts](https://github.com/Vaei/ProcHitReact/wiki/Replicating-Hit-Reacts)
