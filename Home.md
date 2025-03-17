@@ -24,11 +24,11 @@ Browse this Wiki using the sidebar to learn how to make use of ProcHitReact.
 
 The bare minimum actually doesn't involve ProcHitReact, for that you would generally only require hit reaction animations. This of course assumes that you want a generic 'get hit by melee weapon' or a 'get shot by rifle' response.
 
-Of course there are also plenty of cases where ProcHitReact alone can give great results, like running too fast into a wall or bumping into another Pawn.
-
 For a complete hit reaction system, you can combine hit reaction animations with ProcHitReact. ProcHitReact then adds variation and flavour to the hit reactions. This creates a dynamic system that feels alive!
 
 And taking it a step further, you would likely have multiple tiers of hit reactions: Hit Stun, Stagger, Knockback, Knockdown, etc.
+
+Of course there are also plenty of cases where ProcHitReact alone can give great results, like running too fast into a wall or bumping into another Pawn.
 
 This could be a long and complex topic, so the only goal here is to get you thinking about how to build a great system, and ProcHitReact provides the most complex of those ingredients for you.
 
