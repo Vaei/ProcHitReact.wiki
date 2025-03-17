@@ -8,7 +8,7 @@
 * [Parameters](https://github.com/Vaei/ProcHitReact/wiki/Parameters)
 * [Performance](https://github.com/Vaei/ProcHitReact/wiki/Performance)
 * [Debugging](https://github.com/Vaei/ProcHitReact/wiki/Debugging)
-* [Tips & Tricks](https://github.com/Vaei/ProcHitReact/wiki/Tips-and-Tricks)
+* [Further Setup](https://github.com/Vaei/ProcHitReact/wiki/Tips-and-Tricks)
 * [Limitations](https://github.com/Vaei/ProcHitReact/wiki/Limitations)
 
 ## Setup Guides
