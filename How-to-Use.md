@@ -2,8 +2,31 @@
 
 # Installation
 
+## Pre-Compiled Binaries
+
 > [!IMPORTANT]
-> The plugin needs to be added to your project, and not the engine
+> This is the easy method for new users but not the recommended method
+> <br>These can be installed either to your project or the engine
+> <br>These are available for Win64 only
+
+> [!NOTE]
+> Only the 2 most recent engine versions are included
+> <br>Pre-Compiled binaries may be delayed, for the quickest access to latest release, use `git clone`
+
+Download the version that corresponds to the engine version you are using.
+
+[Download for 5.5 TODO](1) or 
+[Download for 5.4 TODO](2)
+
+Create a Plugins folder in your project directory, or you can create it in your Engine's `Plugins\Marketplace` folder. Extract the plugin from the zip file into this folder.
+
+When you load your project, open the Plugins browser, and enable `ProcHitReact` then restart the editor.
+
+## Git Clone
+
+> [!IMPORTANT]
+> This is the recommended method
+> <br>The plugin needs to be added to your project, and not the engine
 
 > [!WARNING]
 > Do not download as a zip, or you will not receive content
