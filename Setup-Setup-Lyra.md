@@ -7,17 +7,18 @@
 
 Add `ProcHitReact` to the `Plugins` folder in the new Lyra project. Compile the project. Then open it.
 
-Open `/ShooterCore/Game/B_Hero_ShooterMannequin`
+Open `ShooterCore/Game/B_Hero_ShooterMannequin`
 
-Add a `HitReact` component
+Add a `BP_HitReact` component
 
-![image](https://github.com/user-attachments/assets/392fb29f-ae62-4204-b82f-ca4d48d853f1)
+> [!TIP]
+> The blueprint version is already setup for UE5 Manny and Quinn
 
 # Physics Setup
 
 The physics asset in Lyra is extremely rigid, generally with a mere 10 degrees of freedom. Even if we setup Hit React for it, we would barely notice it doing anything.
 
-Open the physics asset `/Game/Characters/Heroes/Mannequin/Rig/PA_Mannequin`
+Open the physics asset `Content/Characters/Heroes/Mannequin/Rig/PA_Mannequin`
 
 Create a new constraint profile with significantly higher swing and twist limits.
 
@@ -26,7 +27,9 @@ Lyra also has linear constraints unlocked, so select them all `Ctrl+Shift+A` and
 > [!NOTE]
 > Constraint profile creation is not covered by this guide
 
-We will be using the profile `HitReact.Profile.TakeShot.NoArms`. This gives us a twitch response.
+# Profile
+
+We will be using the `HRP_Shot` profile. This gives us a response when we get shot that layers over the existing hit reaction animations.
 
 Select the profile on the `HitReact` component and assign the name of the new constraint profile you just made to the `Constraint Profile` field for `Default Bone Apply Params`.
 
