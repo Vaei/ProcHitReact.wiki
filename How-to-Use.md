@@ -54,3 +54,6 @@ Feel free to `@vaei` on [Unreal Source Discord](https://discord.com/invite/unrea
 # Next Stages
 
 Check the [Third Person Template](https://github.com/Vaei/ProcHitReact/wiki/Setup-New-Project) guide for further instructions
+
+> [!NOTE]
+> You probably want to delete the Demo content from the plugin's Content folder once you're done with it to avoid bloating your project
