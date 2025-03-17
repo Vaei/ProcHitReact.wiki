@@ -15,9 +15,9 @@
 * [Limitations](https://github.com/Vaei/ProcHitReact/wiki/Limitations)
 
 ## Setup Guides
-* [Add to Third Person Template](https://github.com/Vaei/ProcHitReact/wiki/Setup-New-Project)
-* [Add to ActionRPG](https://github.com/Vaei/ProcHitReact/wiki/Setup-Action-RPG)
-* [Add to Lyra](https://github.com/Vaei/ProcHitReact/wiki/Setup-Setup-Lyra)
+* [Setup Third Person Template](https://github.com/Vaei/ProcHitReact/wiki/Setup-Third-Person-Template)
+* [Setup ActionRPG](https://github.com/Vaei/ProcHitReact/wiki/Setup-Action-RPG)
+* [Setup Lyra](https://github.com/Vaei/ProcHitReact/wiki/Setup-Setup-Lyra)
 
 ## General Guides
 * [Specifying the Mesh Component](https://github.com/Vaei/ProcHitReact/wiki/Specifying-the-Mesh-Component)
