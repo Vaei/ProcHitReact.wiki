@@ -17,6 +17,18 @@ Browse this Wiki using the sidebar to learn how to make use of ProcHitReact.
 > [!Important]
 > Supports UE5.3+
 
+## Recipe
+
+Generally to build a complete hit reaction system you require multiple 'ingredients' to get a good result.
+
+The bare minimum actually doesn't involve ProcHitReact, for that you would generally only require hit reaction animations. This of course assumes that you want a generic 'get hit by melee weapon' or a 'get shot by rifle' response. There are plenty of cases where ProcHitReact alone can give great results, like running too fast into a wall or bumping into another Pawn.
+
+For a complete hit reaction system, you can combine hit reaction animations with ProcHitReact. ProcHitReact then adds variation and flavour to the hit reactions. This creates a dynamic system that feels alive!
+
+And taking it a step further, you would likely have multiple tiers of hit reactions: Hit Stun, Stagger, Knockback, Knockdown, etc.
+
+This could be a long and complex topic, so the only goal here is to get you thinking about how to build a great system, and ProcHitReact provides the most complex of those ingredients for you.
+
 ## Structure
 
 ![firefox_2025-03-17_14-13-35](https://github.com/user-attachments/assets/f8154e57-2fb5-4964-9563-2baa86c18173)
