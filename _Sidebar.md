@@ -19,8 +19,5 @@
 * [Add to Lyra](https://github.com/Vaei/ProcHitReact/wiki/Setup-Setup-Lyra)
 
 ## General Guides
-* [Blend Parameters](https://github.com/Vaei/ProcHitReact/wiki/Blend-Parameters)
-* [Ignore Child Bones When Simulating](https://github.com/Vaei/ProcHitReact/wiki/Ignore-Child-Bones)
 * [Replicating Hit Reacts](https://github.com/Vaei/ProcHitReact/wiki/Replicating-Hit-Reacts)
 * [Specifying the Mesh Component](https://github.com/Vaei/ProcHitReact/wiki/Specifying-the-Mesh-Component)
-* [Remap & Blacklist Bones](https://github.com/Vaei/ProcHitReact/wiki/Remap-and-Blacklist-Bones)
