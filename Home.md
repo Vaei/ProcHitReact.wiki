@@ -19,7 +19,8 @@ Browse this Wiki using the sidebar to learn how to make use of ProcHitReact.
 
 ## Recipe
 
-Generally to build a complete hit reaction system you require multiple 'ingredients' to get a good result.
+> [!TIP]
+> Generally to build a complete hit reaction system you require multiple 'ingredients' to get a good result
 
 The bare minimum actually doesn't involve ProcHitReact, for that you would generally only require hit reaction animations. This of course assumes that you want a generic 'get hit by melee weapon' or a 'get shot by rifle' response. There are plenty of cases where ProcHitReact alone can give great results, like running too fast into a wall or bumping into another Pawn.
 
