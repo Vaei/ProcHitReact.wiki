@@ -2,42 +2,24 @@
 
 TODO outdated screenshots and information
 
-# Introduction
+# The Right Method
 
 > [!IMPORTANT]
-> If we want to trigger a hit react from the server to play on simulated proxies, we will need to send that data somehow
+> Where your Hit React is triggered from in a multiplayer game can differ depending on the use-case and project setup
 
-> [!TIP]
-> All pertinent types have network serialization built in and are capable of being replicated
-> <br>If we want to send all of the data required to call `UHitReact::HitReactTrigger()` or the impulse-specific version such as `UHitReact::HitReactTrigger_Radial()` then all we need to do is replicate `FHitReactTrigger`
-
-> [!CAUTION]
-> Sending all of this data could potentially be heavy
-> <br>Generally there should be no need for it because hit reacts should typically occur from events that are already replicated or even predicted
-
-# Implementation
-
-> [!NOTE]
-> The only data that needs to change during runtime is held in `FHitReactImpulseWorldParams` which is declared as `FHitReactApplyParams::WorldSpaceParams`
-> <br>`FHitReactImpulseWorldParams` contains 3 vectors, one for each impulse type
-> <br>If you do not change the vectors that aren't relevant to the impulse type(s) being applied, it should not occur additional cost via replication
-
-For example, if we have a generic hit react that occurs when characters walk into each other, we would declare a `FHitReactApplyParams OnWalkIntoCharacterParams;` and a corresponding function or event that we can call.
-
-![UnrealEditor-Win64-DebugGame_2024-10-26_20-14-31](https://github.com/user-attachments/assets/c57ac72b-0d37-442a-884a-e86135010aeb)
-
-> [!TIP]
-> You could also send additional data along with the event, such as a magnitude, for anything that isn't constant
-
-> [!TIP]
-> When working with blueprints, use the `SetHitReactApplyWorldParams` node to conveniently update the `FHitReactApplyParams` with a new `FHitReactImpulseWorldParams`
-> <br>See also, `SetHitReactApplyWorldLinearDirection`, `SetHitReactApplyWorldAngularDirection`, `SetHitReactApplyWorldRadialLocation`
+Here are some examples:
+* Play hit react when getting hit by a weapon (melee or rifle, etc.)
+  * If your project uses GAS then the server applies a gameplay cue that contains a location and normal and possibly a bone and calls `HitReact()`
+  * Otherwise the event that notifies all net roles that the server has applied damage will call `HitReact()` but this is now entirely project-dependent and up to you to determine the correct method
+* Play hit react when landing from a significant height
+  * `ACharacter::OnLanded()` event is net predicted and occurs on all net roles, and can call `HitReact()`
+* Play hit react when running into a wall
+  * `ACharacter::MoveBlockedBy()` event is net predicted and occurs on all net roles, and can call `HitReact()` but is not available to BP
 
 # Gameplay Cues
 
 > [!IMPORTANT]
-> If a hit react is triggered as a result of a gameplay ability, we need this to play on simulated proxies using Gameplay Cues
-> <br>ProcHitReact is fully tested and confirmed functional with Gameplay Cues
+> This is the ideal place to trigger a HitReact if using GAS and the need for a HitReact stems from an ability event
 
 > [!TIP]
 > In the simplest terms, a Gameplay Cue is used to send cosmetic events, and are replicated to simulated proxies by default
@@ -86,3 +68,30 @@ ActorInfo->AbilitySystemComponent->ExecuteGameplayCue(HitReactCueTag, CueParams)
 Blueprint equivalent example:
 
 ![UnrealEditor-Win64-DebugGame_2024-10-26_20-11-05](https://github.com/user-attachments/assets/3a4e25e2-a36b-4074-959d-55f7eba525b1)
+
+# Triggers
+
+> [!CAUTION]
+> This method is not recommended and primarily exists for extraordinary use-cases
+> <br>Generally there should be no need for this because hit reacts should typically occur from events that are already replicated or even predicted
+
+**You do not need this guide unless you have a reason to perform hit reactions with a complete data set**
+
+> [!TIP]
+> All pertinent types have network serialization built in and are capable of being replicated
+
+> [!WARNING]
+> Sending all of this data frequently could be heavy in terms of net bandwidth cost
+
+These data types are included with net serialization that can be used as triggers for hit reacts:
+* `FHitReactInputParams` bone simulation properties
+* `FHitReactTrigger : public FHitReactInputParams` all impulse properties
+* `FHitReactTrigger_Linear : public FHitReactInputParams` linear impulse properties
+* `FHitReactTrigger_Angular : public FHitReactInputParams` angular impulse properties
+* `FHitReactTrigger_Radial : public FHitReactInputParams` radial impulse properties
+
+These data types have an associated trigger function:
+* `FHitReactTrigger` ➜ `UHitReact::HitReactTrigger()`
+* `FHitReactTrigger_Linear` ➜ `UHitReact::HitReactTrigger_Linear()`
+* `FHitReactTrigger_Angular` ➜ `UHitReact::HitReactTrigger_Angular()`
+* `FHitReactTrigger_Radial` ➜ `UHitReact::HitReactTrigger_Radial()`
