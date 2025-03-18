@@ -1,6 +1,6 @@
 # <img align="right" width=128, height=128 src="https://github.com/Vaei/ProcHitReact/blob/main/Resources/Icon128.png">
 
-# The Right Method
+# Pathways
 
 > [!IMPORTANT]
 > Where your Hit React is triggered from in a multiplayer game can differ depending on the use-case and project setup
@@ -8,7 +8,7 @@
 Here are some examples:
 * Play hit react when getting hit by a weapon (melee or rifle, etc.)
   * If your project uses GAS then the server applies a gameplay cue that contains a location and normal and possibly a bone and calls `HitReact()`
-  * Otherwise the event that notifies all net roles that the server has applied damage will call `HitReact()` but this is now entirely project-dependent and up to you to determine the correct method
+  * Otherwise the event that notifies all net roles that the server has applied damage will call `HitReact()` but this is now entirely project-dependent and up to you to determine the correct pathway
 * Play hit react when landing from a significant height
   * `ACharacter::OnLanded()` event is net predicted and occurs on all net roles, and can call `HitReact()`
 * Play hit react when running into a wall
