@@ -25,49 +25,15 @@ Here are some examples:
 > In the simplest terms, a Gameplay Cue is used to send cosmetic events, and are replicated to simulated proxies by default
 > <br>If you don't know what a Gameplay Cue is [then read here for a full explanation](https://github.com/tranek/GASDocumentation?tab=readme-ov-file#concepts-gc)
 
-This is the gameplay cue used to create the overview video!
+This is the gameplay cue used to create the showcase video:
 
-![UnrealEditor-Win64-DebugGame_2024-10-26_19-31-44](https://github.com/user-attachments/assets/effe2a64-f938-465b-b8be-043b10d98c55)
+![UnrealEditor-Win64-DebugGame_2025-03-18_13-30-48](https://github.com/user-attachments/assets/6c2cc74d-4b97-440d-8b07-5a75caa60ce7)
 
-For the sake of completeness:
-
-![image](https://github.com/user-attachments/assets/70acd6d2-8451-4aa5-bc3c-b334d9b24052)
+![UnrealEditor-Win64-DebugGame_2025-03-18_13-31-16](https://github.com/user-attachments/assets/bea069f5-b90c-4d0e-a110-48b35c9465c4)
 
 The gameplay cue was triggered via the [PushPawn](https://github.com/Vaei/PushPawn) push ability.
 
-```cpp
-// Get the AvatarActor
-AActor* AvatarActor = ActorInfo ? ActorInfo->AvatarActor.Get() : nullptr;
-APawn* Pushee = Cast<APawn>(AvatarActor);
-if (!Pushee)
-{
-	return true;
-}
-
-// Prepare the HitReact parameters
-const FGameplayEventData& EventData = *TriggerEventData;
-
-// Get the push direction from the event data, round to reduce network traffic
-static constexpr bool bForce2D = true;
-const FVector PushDirection = UPushStatics::GetPushDirectionFromEventData(EventData, bForce2D);
-
-// Get the push strength if we want to scale the impulse, round to reduce network traffic
-// const float Strength = UPushStatics::GetPushStrength(Pushee, PushParams);
-// const float RoundedStrength = FMath::RoundToFloat(Strength * 10.f) / 10.f;
-
-// Set up the impulse parameters for the HitReact
-FGameplayCueParameters CueParams { TriggerEventData->ContextHandle };
-CueParams.Instigator = Pushee;
-CueParams.Normal = PushDirection;
-// CueParams.RawMagnitude = RoundedStrength;  // You could use this to scale the impulse strength if you want
-
-// Execute the GameplayCue
-ActorInfo->AbilitySystemComponent->ExecuteGameplayCue(HitReactCueTag, CueParams);
-```
-
-Blueprint equivalent example:
-
-![UnrealEditor-Win64-DebugGame_2024-10-26_20-11-05](https://github.com/user-attachments/assets/3a4e25e2-a36b-4074-959d-55f7eba525b1)
+![image](https://github.com/user-attachments/assets/70958a00-f7c6-4654-8ef8-94ab121fcbd9)
 
 # Triggers
 
