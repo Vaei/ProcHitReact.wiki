@@ -6,6 +6,8 @@
 > [!NOTE]
 > This guide assumes you have [installed the HitReact plugin](https://github.com/Vaei/ProcHitReact/wiki/How-to-Use) and enabled it before starting
 
+# Setup
+
 Open `Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter`
 
 Add the `BP_HitReact` component and rename it to `HitReact`
@@ -42,6 +44,12 @@ Add this setup to apply the radial impulse 50.0cm in front of the character's `s
 > You don't need to connect anything for impulses that you won't use
 > <br>Radial impulses get fantastic results and are easy to use
 > <br>Use `p.HitReact.Draw 1` to see where the radial impulse is applied
+
+# Completed Setup
+
+![UnrealEditor-Win64-DebugGame_2025-03-19_08-35-24](https://github.com/user-attachments/assets/b08328fd-d6e6-4273-a1f0-b7704bd45298)
+
+# Testing
 
 Now to test! Play in editor and press `H` and you will see the character flop!
 
