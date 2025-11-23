@@ -41,6 +41,8 @@ Create a Plugins folder in your project directory if it does not already exist.
 
 Use `git clone https://github.com/Vaei/ProcHitReact.git` and clone it into this `Plugins` folder.
 
+If you want Demo Content then Download Content from [Releases](https://github.com/Vaei/ProcHitReact/releases/tag/release) and unzip to the plugin's Content directory.
+
 Right click your .uproject (not the .uplugin) and `Generate Visual Studio project files`.
 
 If you attempt to open your project it will ask "The following modules are missing or built with a different engine version".
